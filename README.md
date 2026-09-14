@@ -5,6 +5,16 @@
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-38bdf8)
 ![Local first](https://img.shields.io/badge/audio-stays%20local-f5ad42)
 
+<p align="center">
+  <a href="https://ko-fi.com/X8K126YVER">
+    <img height="42" src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" alt="Buy me a coffee on Ko-fi" />
+  </a>
+</p>
+
+<p align="center">
+  <sub><em>If SunoJump improves your local audio workflow, a coffee helps me keep its tools tested and maintained.</em></sub>
+</p>
+
 # SunoJump
 
 SunoJump is a private audio variation workstation for before-and-after listening and repeatable batch processing. Every result can keep its seed, hashes, sidecar, and selected analysis reports. Try a short sample first. Compare presets by ear. Commit to a full render only when it sounds right.
